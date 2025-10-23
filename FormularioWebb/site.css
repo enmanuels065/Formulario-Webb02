@@ -1,0 +1,230 @@
+﻿<head runat="server" >
+<title > Formulario</title >
+<link href="~/Stiles/site.css" rel="stylesheet" runat="server" / >
+</head >
+
+body {
+    margin:0 auto;
+    padding:0;
+    background-image: url('imagenes/logoe.png');
+    background-size: cover;
+}
+.fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('imagenes/logoe.png');
+    background-size: cover;
+    background-position:center;
+    z-index:-1;
+}
+.pag {
+    align-content:center;
+}
+summary{text-align:center;}
+.form-container {
+    margin: 0 auto;
+    width: 600px;
+    padding: 20px;
+    background: #fff;
+    padding: 28px;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(20,30,40,0.08);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+.form-container h2{
+    margin-top: 0;
+    text-align:center;
+    color: #222;
+}
+h1{text-align:center;}
+h2{text-align:center;}
+h3{text-align:center;}
+.form-container imagen{
+    display:block;
+    margin:0 auto;
+    width:120px;
+    height:120px;
+
+}
+.form12 {
+}
+.form-group{
+    margin-bottom: 12px;
+}
+.form-agregar{
+    width:800px;
+    margin-bottom: 1px;
+    margin-top:1px;
+    margin:0 auto;
+    padding:50px 10px;
+}
+.form-label1 {
+}
+.form-label{
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    font-size: 14px;
+}
+.label-57{
+    display:block;
+    font-size: 14px;
+    font-weight:600;
+    margin-top: 13px;
+}
+.input-text{
+    width: 90%;
+    padding: 9px 10px;
+    border: 1px solid #cfd8e3;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+.input-text12 {
+    width: 50%;
+    padding: 9px 10px;
+    border: 1px solid #cfd8e3;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+.btn-guardar1{
+    display: blok;
+    margin:auto;
+    width: 10%;
+    padding: 5px 5px;
+    margin-top: 6px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn-guadar:hover{
+    opacity: 0.92;
+}
+.separator{border: 0;
+   border-top: 2px solid rgba(0,0,0,0.08);
+   margin: 10px;
+}
+.gridview{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 18px;
+    overflow:hidden;
+    background:#fff;
+    box-shadow: 0 2px 6px rgba(19,20,30,0.02);
+
+}
+.gridview td{
+    border-top: 1px solid rgba(15,15,15,0.03);
+    padding: 10px 12px;
+    font-size: 15px;
+}
+.gridview th{
+    background-color: #0b84ff;
+    color: #fff;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 10px 12px;
+    border-bottom: 3px solid rgba(0,0,0,0.04);
+}
+.gridview tr:nth-child(odd) td{
+    background: #fbfdff;
+}
+.center{text-align:center;}
+.btn-leer{
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top:6px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor:pointer;
+}
+.btn-leer:hover{opacity:0.92;}
+.btn-actualizar {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background-color: #ffc107;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn-actualizar:hover{opacity:0.92;}
+.btn-eliminar {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn-eliminar:hover{opacity:0.92;}
+.btn-volver {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn-volver:hover{opacity:0.92;}
+
+.btn-ini {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-ini:hover {
+        opacity: 0.92;
+    }
+.btn-iniciar {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn-iniciar:hover {
+        opacity: 0.92;
+}
+.ima2{
+    display:block;
+    margin:0 auto;
+}
+
+
